@@ -1,0 +1,10 @@
+Cerinte functionale:
+1. Utilizatorul sa poata sa se logheze/autentifice;
+2. Utilizatorul poate inregistra o consultatie;
+3. Utilizatorul poate edita informatia despre consultatie;
+4. Doctorul poate vizualiza informatia despre pacient;
+5. Doctorul poate contacta pacientul;
+ Cerinte non-functionale:
+1.Autentificarea sa fie executata sub 1 sec;
+2.Datele sa fie pastrate in siguranta;
+3.Parolele sa fie criptate de cateva ori.
