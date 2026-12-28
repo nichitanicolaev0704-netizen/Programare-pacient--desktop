@@ -3,7 +3,7 @@ IHOSPITAL este o aplicatie performanta ce permite inregistrarea a consultatiilor
 si gestionarea efectiva a datelor pentru medici.
 
 Cerinte software:
-Intel pentium / Ryzen 3;
+Intel pentium / Ryzen 3
 200MB ROM
 1 Gb ram
 
